@@ -1,0 +1,43 @@
+.dashboard {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background-color: #ece9e9;
+  min-height: 100vh;
+}
+
+.dashboard h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.card {
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+  color: rgb(251, 249, 249);
+  text-align: center;
+}
+
+.income { background-color: #4caf50; }
+.expense { background-color: #f44336; }
+.balance { background-color: #2196f3; }
+
+.actions {
+  text-align: center;
+}
+
+.actions button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+}
